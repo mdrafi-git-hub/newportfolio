@@ -1,0 +1,537 @@
+/* Hero / About Section - White & Light Blue Theme */
+.home-hero-section {
+  padding: 5rem 1.5rem var(--section-pad-top-bottom, 1.25rem);
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Master Slide Card (replicating the framed layout in the photo) */
+.hero-slide-card {
+  position: relative;
+  max-width: 1240px;
+  width: 100%;
+  background: #ffffff;
+  border: 2px solid #e0f2fe;
+  border-radius: 32px;
+  padding: 2rem 2.75rem 1.75rem;
+  box-shadow: 0 15px 35px -15px rgba(2, 132, 199, 0.08);
+  overflow: hidden;
+}
+
+/* Decorative Wireframe Grid in Top-Center */
+.bg-grid-box {
+  position: absolute;
+  top: 0;
+  left: 36%;
+  width: 180px;
+  height: 70px;
+  display: flex;
+  border-left: 1.5px solid #bae6fd;
+  border-bottom: 1.5px solid #bae6fd;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.grid-line {
+  flex: 1;
+  border-right: 1.5px solid #bae6fd;
+  height: 100%;
+}
+
+/* Decorative Doodle Shapes in Light Blue */
+.doodle-starburst {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  width: 48px;
+  height: 48px;
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.doodle-squiggle {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.5rem;
+  width: 80px;
+  height: 40px;
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+/* Top Header Row */
+.hero-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.35rem;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.brand-title {
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  color: #0f172a;
+}
+
+.brand-sub {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #0284c7;
+}
+
+.hero-experience-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: #f0f9ff;
+  border: 1.5px solid #bae6fd;
+  padding: 0.35rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #0284c7;
+}
+
+.exp-star {
+  font-size: 0.9rem;
+}
+
+/* Main Content: Monumental Title + Card */
+.hero-main-content {
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 2.75rem;
+  align-items: center;
+  margin-bottom: 1.75rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Monumental Typography (matching the photo) */
+.hero-headline-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-intro-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.name-highlight {
+  font-size: 1rem;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.2px;
+}
+
+.tag-separator {
+  color: #0284c7;
+  font-weight: 900;
+}
+
+.role-highlight {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #0284c7;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hero-monumental-title {
+  font-size: 3.75rem;
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -1.5px;
+  color: #0f172a;
+  text-transform: uppercase;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.85rem;
+}
+
+.title-accent {
+  color: #0284c7;
+}
+
+.hero-subtitle-expert {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #0284c7;
+  margin-bottom: 0.55rem;
+  line-height: 1.35;
+}
+
+.hero-summary {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.55;
+  max-width: 500px;
+  margin-bottom: 1.35rem;
+}
+
+.hero-cta-group {
+  display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.btn-hero-primary {
+  background: #0284c7;
+  color: #ffffff;
+  padding: 0.75rem 1.6rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.28);
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-hero-primary:hover {
+  background: #0369a1;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(2, 132, 199, 0.38);
+}
+
+.btn-hero-secondary {
+  background: #f0f9ff;
+  color: #0284c7;
+  border: 1.5px solid #bae6fd;
+  padding: 0.75rem 1.6rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-hero-secondary:hover {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+  transform: translateY(-2px);
+}
+
+/* Presentation Card (Right Column) */
+.presentation-card-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Protruding Binder Tabs on Left */
+.binder-tabs {
+  position: absolute;
+  left: -12px;
+  top: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 1;
+}
+
+.tab {
+  width: 20px;
+  height: 42px;
+  border-radius: 7px 0 0 7px;
+  box-shadow: -2px 2px 6px rgba(2, 132, 199, 0.15);
+}
+
+.tab-sky {
+  background: #38bdf8;
+}
+
+.tab-blue {
+  background: #0284c7;
+}
+
+/* Inner Rounded Frame Card */
+.presentation-inner-card {
+  width: 100%;
+  background: #f0f9ff;
+  border: 2px solid #bae6fd;
+  border-radius: 28px;
+  padding: 1.25rem 1.4rem 1.15rem;
+  box-shadow: 0 12px 28px -10px rgba(2, 132, 199, 0.12);
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+.presentation-inner-card:hover {
+  transform: translateY(-3px);
+}
+
+.presentation-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.presentation-label {
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #0f172a;
+}
+
+.my-career-pill {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #0284c7;
+  background: #ffffff;
+  border: 1.5px solid #bae6fd;
+  padding: 0.2rem 0.75rem;
+  border-radius: 9999px;
+  transition: all 0.2s ease;
+}
+
+.my-career-pill:hover {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+}
+
+/* Workstation Image Box - Optimized to fit comfortably in viewport */
+.presentation-image-box {
+  width: 100%;
+  max-height: 275px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1.5px solid #e0f2fe;
+  background: #ffffff;
+  margin-bottom: 0.85rem;
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.presentation-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+}
+
+/* Card Footer */
+.presentation-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.color-indicators {
+  display: flex;
+  gap: 5px;
+}
+
+.pill-dot {
+  width: 20px;
+  height: 6px;
+  border-radius: 4px;
+}
+
+.pill-sky {
+  background: #38bdf8;
+}
+
+.pill-blue {
+  background: #0284c7;
+}
+
+.pill-navy {
+  background: #0f172a;
+}
+
+.presentation-role-tag {
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.6px;
+  color: #0f172a;
+}
+
+/* Bottom Metadata Bar */
+.hero-bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1.5px solid #e0f2fe;
+  padding-top: 1.25rem;
+  position: relative;
+  z-index: 2;
+  flex-wrap: wrap;
+  gap: 1.15rem;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta-label {
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.meta-value {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: 0.25px;
+}
+
+.meta-pill-outline {
+  width: 70px;
+  height: 18px;
+  border: 1.5px solid #bae6fd;
+  border-radius: 9999px;
+  background: #f0f9ff;
+}
+
+.hero-giant-year {
+  font-size: 3.25rem;
+  font-weight: 900;
+  line-height: 1;
+  color: #0284c7;
+  letter-spacing: -1.5px;
+  margin-left: auto;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1080px) {
+  .hero-monumental-title {
+    font-size: 3.4rem;
+  }
+  .hero-slide-card {
+    padding: 2.25rem 2rem 1.75rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-main-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .hero-monumental-title {
+    font-size: 2.85rem;
+  }
+  .bg-grid-box {
+    display: none;
+  }
+  .hero-giant-year {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-hero-section {
+    padding: 4.75rem 1rem var(--section-pad-mobile, 0.75rem);
+  }
+  .hero-slide-card {
+    padding: 1.5rem 1.15rem 1.35rem;
+    border-radius: 24px;
+  }
+  .hero-top-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .hero-experience-badge {
+    font-size: 0.78rem;
+    padding: 0.3rem 0.8rem;
+  }
+  .hero-monumental-title {
+    font-size: clamp(2rem, 7vw, 2.6rem);
+    letter-spacing: -1px;
+    margin-bottom: 0.75rem;
+  }
+  .hero-subtitle-expert {
+    font-size: 0.95rem;
+  }
+  .hero-summary {
+    font-size: 0.88rem;
+    margin-bottom: 1.15rem;
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.65rem;
+  }
+  .btn-hero-primary,
+  .btn-hero-secondary {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    padding: 0.7rem 1.25rem;
+    font-size: 0.88rem;
+  }
+  .binder-tabs {
+    display: none;
+  }
+  .presentation-inner-card {
+    padding: 0.85rem;
+  }
+  .presentation-image-box {
+    height: 220px;
+  }
+  .hero-bottom-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .meta-pill-outline {
+    display: none;
+  }
+  .hero-giant-year {
+    margin-left: 0;
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-hero-section {
+    padding: 4.5rem 0.75rem var(--section-pad-mobile, 0.75rem);
+  }
+  .hero-slide-card {
+    padding: 1.25rem 1rem 1.25rem;
+    border-radius: 20px;
+  }
+  .hero-monumental-title {
+    font-size: 1.95rem;
+  }
+  .presentation-image-box {
+    height: 190px;
+  }
+}

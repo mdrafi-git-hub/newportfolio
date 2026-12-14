@@ -1,0 +1,314 @@
+/* Skills & Tools Section - Dual Side-Tab Cards Layout */
+.skillstools-section {
+  padding: var(--section-pad-top-bottom, 1.25rem) 1.5rem;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Master Slide Card */
+.skillstools-slide-card {
+  position: relative;
+  max-width: 1240px;
+  width: 100%;
+  background: #ffffff;
+  border: 2px solid #e0f2fe;
+  border-radius: 32px;
+  padding: 2rem 2.75rem 2.5rem;
+  box-shadow: 0 15px 35px -15px rgba(2, 132, 199, 0.08);
+  overflow: hidden;
+}
+
+/* Wireframe Grid in Top Center */
+.skillstools-grid-box {
+  position: absolute;
+  top: 0;
+  left: 45%;
+  width: 180px;
+  height: 60px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  border-left: 1.5px solid #bae6fd;
+  border-bottom: 1.5px solid #bae6fd;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.grid-cell {
+  border-right: 1.5px solid #bae6fd;
+  border-bottom: 1.5px solid #bae6fd;
+}
+
+/* Top Header Row */
+.skillstools-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.15rem;
+  position: relative;
+  z-index: 2;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.skillstools-header-left {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  flex-wrap: wrap;
+}
+
+.skillstools-title {
+  font-size: 3.25rem;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  color: #0f172a;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.tools-count-badge {
+  display: inline-block;
+  padding: 0.42rem 1.15rem;
+  background: #f0f9ff;
+  border: 1.5px solid #bae6fd;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #0284c7;
+  letter-spacing: -0.2px;
+}
+
+/* Top Right Brand */
+.skillstools-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Sub-row */
+.skillstools-sub-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.25rem;
+  position: relative;
+  z-index: 2;
+}
+
+.skills-badge-label {
+  display: inline-block;
+  padding: 0.42rem 1.4rem;
+  border: 2px solid #0f172a;
+  border-radius: 9999px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #0f172a;
+  background: transparent;
+  letter-spacing: -0.2px;
+}
+
+.color-indicators {
+  display: flex;
+  gap: 7px;
+}
+
+.pill-dot {
+  width: 28px;
+  height: 7px;
+  border-radius: 4px;
+}
+
+.pill-sky {
+  background: #38bdf8;
+}
+
+.pill-blue {
+  background: #0284c7;
+}
+
+.pill-navy {
+  background: #0f172a;
+}
+
+/* Tabbed Side-Bar Cards Grid (Matching Reference Photo) */
+.side-tab-cards-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem 0.95rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Individual Card - Compact Height & Width */
+.side-tab-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 10px;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 0.85rem;
+  box-shadow: 0 8px 22px -6px rgba(2, 132, 199, 0.1), 0 2px 6px rgba(0, 0, 0, 0.04);
+  border: 1px solid #e0f2fe;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: default;
+}
+
+.side-tab-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px -6px rgba(2, 132, 199, 0.22);
+  border-color: #bae6fd;
+}
+
+/* Vertical Side Accent Bars on Left and Right */
+.side-bar {
+  position: absolute;
+  top: 15%;
+  bottom: 15%;
+  width: 6px;
+  border-radius: 9999px;
+  transition: transform 0.25s ease;
+}
+
+.left-bar {
+  left: -3px;
+}
+
+.right-bar {
+  right: -3px;
+}
+
+.side-tab-card:hover .side-bar {
+  transform: scaleY(1.15);
+}
+
+/* Color Grading for Columns (White & Light Blue Spectrum) */
+.col-accent-1 .side-bar {
+  background: #38bdf8;
+}
+
+.col-accent-2 .side-bar {
+  background: #0284c7;
+}
+
+.col-accent-3 .side-bar {
+  background: #0369a1;
+}
+
+.col-accent-4 .side-bar {
+  background: #0ea5e9;
+}
+
+.col-accent-5 .side-bar {
+  background: #7dd3fc;
+}
+
+/* Card Content Inner */
+.card-content-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.skill-card-text {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.35;
+  letter-spacing: -0.2px;
+  transition: color 0.25s ease;
+}
+
+.side-tab-card:hover .skill-card-text {
+  color: #0284c7;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1100px) {
+  .side-tab-cards-container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .skillstools-title {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 860px) {
+  .side-tab-cards-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.15rem 0.95rem;
+  }
+  .skillstools-slide-card {
+    padding: 2rem 1.75rem 2rem;
+  }
+  .skillstools-grid-box {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .skillstools-section {
+    padding: var(--section-pad-mobile, 0.75rem) 1rem;
+  }
+  .skillstools-slide-card {
+    padding: 1.5rem 1.15rem 1.5rem;
+    border-radius: 24px;
+  }
+  .skillstools-title {
+    font-size: clamp(2rem, 6.5vw, 2.5rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .side-tab-cards-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem 0.65rem;
+  }
+  .side-tab-card {
+    min-height: 70px;
+    padding: 0.75rem 0.6rem;
+    border-radius: 12px;
+  }
+  .side-bar {
+    width: 3px;
+  }
+  .skill-card-text {
+    font-size: 0.82rem;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 480px) {
+  .skillstools-section {
+    padding: var(--section-pad-mobile, 0.75rem) 0.75rem;
+  }
+  .skillstools-slide-card {
+    padding: 1.25rem 0.95rem 1.25rem;
+    border-radius: 20px;
+  }
+  .skillstools-title {
+    font-size: 1.95rem;
+  }
+  .side-tab-cards-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.65rem 0.5rem;
+  }
+  .side-tab-card {
+    min-height: 64px;
+    padding: 0.6rem 0.5rem;
+  }
+  .skill-card-text {
+    font-size: 0.78rem;
+  }
+  .tools-count-badge {
+    font-size: 0.78rem;
+    padding: 0.35rem 0.85rem;
+  }
+}

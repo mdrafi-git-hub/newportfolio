@@ -1,0 +1,333 @@
+/* What I Do Section - White & Light Blue Theme */
+.whatido-section {
+  padding: var(--section-pad-top-bottom, 1.25rem) 1.5rem;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Master Slide Card (consistent with Home Hero slide frame) */
+.whatido-slide-card {
+  position: relative;
+  max-width: 1240px;
+  width: 100%;
+  background: #ffffff;
+  border: 2px solid #e0f2fe;
+  border-radius: 32px;
+  padding: 2rem 2.75rem 2.25rem;
+  box-shadow: 0 15px 35px -15px rgba(2, 132, 199, 0.08);
+  overflow: hidden;
+}
+
+/* Wireframe Grid in Top Center (matching reference photo) */
+.whatido-grid-box {
+  position: absolute;
+  top: 0;
+  left: 45%;
+  width: 180px;
+  height: 60px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  border-left: 1.5px solid #bae6fd;
+  border-bottom: 1.5px solid #bae6fd;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.grid-cell {
+  border-right: 1.5px solid #bae6fd;
+  border-bottom: 1.5px solid #bae6fd;
+}
+
+/* Top Header Row */
+.whatido-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.15rem;
+  position: relative;
+  z-index: 2;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.whatido-header-left {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.whatido-title {
+  font-size: 3.25rem;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  color: #0f172a;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* Arrow circle button */
+.arrow-circle-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid #0f172a;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f172a;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.arrow-circle-btn svg {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.25s ease;
+}
+
+.arrow-circle-btn:hover {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.arrow-circle-btn:hover svg {
+  transform: translateX(3px);
+}
+
+/* Top Right Brand */
+.whatido-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Sub-row: "Our Services" + Color Pills */
+.whatido-sub-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.6rem;
+  position: relative;
+  z-index: 2;
+}
+
+.services-badge {
+  display: inline-block;
+  padding: 0.42rem 1.4rem;
+  border: 2px solid #0f172a;
+  border-radius: 9999px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #0f172a;
+  background: transparent;
+  letter-spacing: -0.2px;
+}
+
+.color-indicators {
+  display: flex;
+  gap: 7px;
+}
+
+.pill-dot {
+  width: 28px;
+  height: 7px;
+  border-radius: 4px;
+}
+
+.pill-sky {
+  background: #38bdf8;
+}
+
+.pill-blue {
+  background: #0284c7;
+}
+
+.pill-navy {
+  background: #0f172a;
+}
+
+/* Services 2-Column Grid with 01, 02, 03 on left and 04, 05, 06 on right */
+.services-list-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+  gap: 1.25rem 2.25rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Dumbbell / Connected Capsule Item */
+.service-capsule-item {
+  display: flex;
+  align-items: center;
+  position: relative;
+  transition: transform 0.25s ease;
+}
+
+.service-capsule-item:hover {
+  transform: translateX(5px);
+}
+
+/* Numbered Circle Badge */
+.capsule-number-badge {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border-radius: 50%;
+  background: #f0f9ff;
+  border: 2px solid #bae6fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);
+  transition: all 0.25s ease;
+}
+
+.number-text {
+  font-size: 1rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.service-capsule-item:hover .capsule-number-badge {
+  background: #0284c7;
+  border-color: #0284c7;
+}
+
+.service-capsule-item:hover .number-text {
+  color: #ffffff;
+}
+
+/* Connecting Bridge / Neck */
+.capsule-neck {
+  width: 16px;
+  height: 20px;
+  background: #f0f9ff;
+  border-top: 2px solid #bae6fd;
+  border-bottom: 2px solid #bae6fd;
+  margin-left: -2px;
+  margin-right: -2px;
+  z-index: 2;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.service-capsule-item:hover .capsule-neck {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+}
+
+/* Main Pill Body */
+.capsule-body {
+  flex: 1;
+  background: #f0f9ff;
+  border: 2px solid #bae6fd;
+  border-radius: 9999px;
+  padding: 0.95rem 2rem;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(2, 132, 199, 0.06);
+  transition: all 0.25s ease;
+}
+
+.service-capsule-item:hover .capsule-body {
+  background: #ffffff;
+  border-color: #0284c7;
+  box-shadow: 0 10px 24px rgba(2, 132, 199, 0.14);
+}
+
+.service-title-text {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.2px;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1024px) {
+  .whatido-title {
+    font-size: 2.8rem;
+  }
+  .whatido-slide-card {
+    padding: 2.25rem 2rem 2.25rem;
+  }
+  .whatido-grid-box {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .services-list-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-auto-flow: row;
+    gap: 1.15rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .whatido-section {
+    padding: var(--section-pad-mobile, 0.75rem) 1rem;
+  }
+  .whatido-slide-card {
+    padding: 1.5rem 1.15rem 1.5rem;
+    border-radius: 24px;
+  }
+  .whatido-title {
+    font-size: clamp(2rem, 6.5vw, 2.5rem);
+  }
+  .arrow-circle-btn {
+    width: 42px;
+    height: 42px;
+  }
+  .capsule-number-badge {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+  }
+  .capsule-body {
+    padding: 0.75rem 1.15rem;
+  }
+  .service-title-text {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .whatido-section {
+    padding: var(--section-pad-mobile, 0.75rem) 0.75rem;
+  }
+  .whatido-slide-card {
+    padding: 1.25rem 0.95rem 1.25rem;
+    border-radius: 20px;
+  }
+  .whatido-title {
+    font-size: 1.95rem;
+  }
+  .capsule-number-badge {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+  }
+  .number-text {
+    font-size: 0.88rem;
+  }
+  .capsule-neck {
+    width: 10px;
+    height: 14px;
+  }
+  .capsule-body {
+    padding: 0.65rem 0.95rem;
+  }
+  .service-title-text {
+    font-size: 0.88rem;
+  }
+}
